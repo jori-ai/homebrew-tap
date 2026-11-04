@@ -10,10 +10,10 @@ class Jori < Formula
   # the first run installs Jori there and opens setup; every later run is the
   # checkout's own CLI. `jori update` updates Jori; `brew upgrade jori` only
   # updates this command.
+  depends_on :macos
   depends_on "git"
   depends_on "node"
   depends_on "ollama" => :recommended
-  depends_on :macos
 
   def install
     libexec.install "site/install.sh"
@@ -44,7 +44,7 @@ class Jori < Formula
   end
 
   test do
-    assert_predicate libexec/"install.sh", :exist?
+    assert_path_exists libexec/"install.sh"
     assert_match "JORI_HOME", (bin/"jori").read
   end
 end

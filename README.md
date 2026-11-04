@@ -1,6 +1,7 @@
 # Jori for Homebrew
 
 ```bash
+brew trust jori-ai/tap          # Homebrew asks you to trust a tap before it installs from it
 brew install jori-ai/tap/jori
 jori setup
 ```
