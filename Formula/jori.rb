@@ -10,8 +10,8 @@ class Jori < Formula
   # the first run installs Jori there and opens setup; every later run is the
   # checkout's own CLI. `jori update` updates Jori; `brew upgrade jori` only
   # updates this command.
-  depends_on :macos
   depends_on "git"
+  depends_on :macos
   depends_on "node"
   depends_on "ollama" => :recommended
 
