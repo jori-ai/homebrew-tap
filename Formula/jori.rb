@@ -1,8 +1,8 @@
 class Jori < Formula
   desc "Always-on assistant that runs on your Claude subscription"
   homepage "https://getjori.ai"
-  url "https://github.com/jori-ai/jori/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "5da84d1b730f9f763d495e525f3aa0b6b0887ca7d9499b77ee814d2e5a8c7895"
+  url "https://github.com/jori-ai/jori/archive/refs/tags/installer-v0.3.0.tar.gz"
+  sha256 "d27bdbf120c00a86d1b672577e1babe1e26b62e9328657492430d9cd1ae7a26b"
   license "Apache-2.0"
 
   # Jori itself lives in a git checkout (default ~/Dev/jori) that it updates
